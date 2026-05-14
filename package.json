@@ -1,19 +1,29 @@
 {
   "name": "api-testing-mcp",
   "version": "1.0.0",
+  "description": "MCP server for API testing",
   "type": "module",
+  "main": "index.js",
   "bin": {
     "api-testing-mcp": "./dist/index.js"
   },
-  "description": "",
-  "main": "index.js",
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "mcp",
+    "api",
+    "testing",
+    "model context protocol",
+    "cursor",
+    "tool calls",
+    "tool responses",
+    "clause",
+    "zod  schemas"
+  ],
+  "author": "Vishal Potinda",
+  "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
     "axios": "^1.16.1",
